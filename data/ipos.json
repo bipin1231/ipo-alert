@@ -1,46 +1,79 @@
 [
   {
+    "companyName": "Aashutosh Energy Limited - AEL (RESERVED - FOREIGN EMPLOYMENT)",
+    "issueManager": "NMB CAPITAL LIMITED",
+    "issuedUnit": "60000",
+    "applications": "28209",
+    "appliedUnit": "412130",
+    "amount": "41213000",
+    "openDate": "2026-11-30",
+    "closeDate": "2026-12-03",
+    "lastUpdate": "2026-11-30 17:15:23"
+  },
+  {
+    "companyName": "Aashutosh Energy Limited - AEL (RESERVED - Project Affected Area)",
+    "issueManager": "NMB CAPITAL LIMITED",
+    "issuedUnit": "300000",
+    "applications": "8",
+    "appliedUnit": "5160",
+    "amount": "516000",
+    "openDate": "2026-11-30",
+    "closeDate": "2026-12-14",
+    "lastUpdate": "2026-11-30 17:15:23"
+  },
+  {
+    "companyName": "Aashutosh Energy Limited - AEL (RESERVED - Project Severely Affected Area)",
+    "issueManager": "NMB CAPITAL LIMITED",
+    "issuedUnit": "300000",
+    "applications": "4",
+    "appliedUnit": "3030",
+    "amount": "303000",
+    "openDate": "2026-11-30",
+    "closeDate": "2026-12-14",
+    "lastUpdate": "2026-11-30 17:15:23"
+  },
+  {
     "companyName": "Citizens Super 50 - CTZSU50 (IPO - For General Public)",
     "issueManager": "CITIZENS CAPITAL LIMITED",
     "issuedUnit": "100000000",
-    "applications": "34813",
-    "appliedUnit": "105769130",
-    "amount": "1057691300",
+    "applications": "37240",
+    "appliedUnit": "115403540",
+    "amount": "1154035400",
     "openDate": "2026-11-18",
-    "closeDate": "2026-12-02",
-    "lastUpdate": "2026-11-28 17:15:03"
+    "closeDate": "2026-11-30",
+    "lastUpdate": "2026-11-30 17:15:23"
   },
   {
     "companyName": "Kantipur Pharmaceuticals  Lab Limited - KPLL (RESERVED - FOREIGN EMPLOYMENT)",
     "issueManager": "MUKTINATH CAPITAL LIMITED",
     "issuedUnit": "90000",
-    "applications": "50322",
-    "appliedUnit": "805130",
-    "amount": "80513000",
+    "applications": "60487",
+    "appliedUnit": "956130",
+    "amount": "95613000",
     "openDate": "2026-11-26",
     "closeDate": "2026-12-01",
-    "lastUpdate": "2026-11-28 17:15:03"
+    "lastUpdate": "2026-11-30 17:15:23"
   },
   {
     "companyName": "Kantipur Pharmaceuticals  Lab Limited - KPLL (RESERVED - Project Affected Area)",
     "issueManager": "MUKTINATH CAPITAL LIMITED",
     "issuedUnit": "800000",
-    "applications": "1",
-    "appliedUnit": "10",
-    "amount": "1000",
+    "applications": "2",
+    "appliedUnit": "1010",
+    "amount": "101000",
     "openDate": "2026-11-26",
     "closeDate": "2026-12-10",
-    "lastUpdate": "2026-11-27 17:15:11"
+    "lastUpdate": "2026-11-30 17:15:23"
   },
   {
     "companyName": "Nabil Growth Fund - NABILGF (IPO - For General Public)",
     "issueManager": "NABIL INVESTMENT BANKING LIMITED",
     "issuedUnit": "100000000",
-    "applications": "23051",
-    "appliedUnit": "46980810",
-    "amount": "469808100",
+    "applications": "28596",
+    "appliedUnit": "98655180",
+    "amount": "986551800",
     "openDate": "2026-11-25",
-    "closeDate": "2026-11-30",
-    "lastUpdate": "2026-11-28 17:15:03"
+    "closeDate": "2026-12-09",
+    "lastUpdate": "2026-11-30 17:15:23"
   }
 ]
