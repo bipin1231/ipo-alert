@@ -1,57 +1,46 @@
 [
   {
-    "companyName": "Aashutosh Energy Limited - AEL (RESERVED - FOREIGN EMPLOYMENT)",
-    "issueManager": "NMB CAPITAL LIMITED",
-    "issuedUnit": "60000",
-    "applications": "48685",
-    "appliedUnit": "702030",
-    "amount": "70203000",
-    "openDate": "2026-11-30",
-    "closeDate": "2026-12-03",
-    "lastUpdate": "2026-12-01 17:14:59"
-  },
-  {
     "companyName": "Aashutosh Energy Limited - AEL (RESERVED - Project Affected Area)",
     "issueManager": "NMB CAPITAL LIMITED",
     "issuedUnit": "300000",
-    "applications": "35",
-    "appliedUnit": "21820",
-    "amount": "2182000",
+    "applications": "132",
+    "appliedUnit": "78140",
+    "amount": "7814000",
     "openDate": "2026-11-30",
     "closeDate": "2026-12-14",
-    "lastUpdate": "2026-12-01 17:14:59"
+    "lastUpdate": "2026-12-04 09:15:00"
   },
   {
     "companyName": "Aashutosh Energy Limited - AEL (RESERVED - Project Severely Affected Area)",
     "issueManager": "NMB CAPITAL LIMITED",
     "issuedUnit": "300000",
-    "applications": "29",
-    "appliedUnit": "19560",
-    "amount": "1956000",
+    "applications": "123",
+    "appliedUnit": "94110",
+    "amount": "9411000",
     "openDate": "2026-11-30",
     "closeDate": "2026-12-14",
-    "lastUpdate": "2026-12-01 17:14:59"
+    "lastUpdate": "2026-12-04 09:15:00"
+  },
+  {
+    "companyName": "Him Parbat Hydropower Limited - HPHL (IPO - For General Public)",
+    "issueManager": "CITIZENS CAPITAL LIMITED",
+    "issuedUnit": "3464500",
+    "applications": "23143",
+    "appliedUnit": "253050",
+    "amount": "25305000",
+    "openDate": "2026-12-04",
+    "closeDate": "2026-12-09",
+    "lastUpdate": "2026-12-04 09:15:00"
   },
   {
     "companyName": "Kantipur Pharmaceuticals  Lab Limited - KPLL (RESERVED - Project Affected Area)",
     "issueManager": "MUKTINATH CAPITAL LIMITED",
     "issuedUnit": "800000",
-    "applications": "7",
-    "appliedUnit": "12010",
-    "amount": "1201000",
+    "applications": "8",
+    "appliedUnit": "13910",
+    "amount": "1391000",
     "openDate": "2026-11-26",
     "closeDate": "2026-12-10",
-    "lastUpdate": "2026-12-01 17:14:59"
-  },
-  {
-    "companyName": "Nabil Growth Fund - NABILGF (IPO - For General Public)",
-    "issueManager": "NABIL INVESTMENT BANKING LIMITED",
-    "issuedUnit": "100000000",
-    "applications": "31613",
-    "appliedUnit": "102188460",
-    "amount": "1021884600",
-    "openDate": "2026-11-25",
-    "closeDate": "2026-12-09",
-    "lastUpdate": "2026-12-01 17:14:59"
+    "lastUpdate": "2026-12-03 17:15:21"
   }
 ]
