@@ -3,44 +3,33 @@
     "companyName": "Aashutosh Energy Limited - AEL (RESERVED - Project Affected Area)",
     "issueManager": "NMB CAPITAL LIMITED",
     "issuedUnit": "300000",
-    "applications": "620",
-    "appliedUnit": "371750",
-    "amount": "37175000",
+    "applications": "901",
+    "appliedUnit": "515030",
+    "amount": "51503000",
     "openDate": "2026-11-30",
     "closeDate": "2026-12-14",
-    "lastUpdate": "2026-12-09 17:15:24"
+    "lastUpdate": "2026-12-10 17:15:30"
   },
   {
     "companyName": "Aashutosh Energy Limited - AEL (RESERVED - Project Severely Affected Area)",
     "issueManager": "NMB CAPITAL LIMITED",
     "issuedUnit": "300000",
-    "applications": "653",
-    "appliedUnit": "468540",
-    "amount": "46854000",
+    "applications": "907",
+    "appliedUnit": "662200",
+    "amount": "66220000",
     "openDate": "2026-11-30",
     "closeDate": "2026-12-14",
-    "lastUpdate": "2026-12-09 17:15:24"
-  },
-  {
-    "companyName": "Him Parbat Hydropower Limited - HPHL (IPO - For General Public)",
-    "issueManager": "CITIZENS CAPITAL LIMITED",
-    "issuedUnit": "3464500",
-    "applications": "2278875",
-    "appliedUnit": "25899820",
-    "amount": "2589982000",
-    "openDate": "2026-12-04",
-    "closeDate": "2026-12-09",
-    "lastUpdate": "2026-12-09 17:15:24"
+    "lastUpdate": "2026-12-10 17:15:30"
   },
   {
     "companyName": "Kantipur Pharmaceuticals  Lab Limited - KPLL (RESERVED - Project Affected Area)",
     "issueManager": "MUKTINATH CAPITAL LIMITED",
     "issuedUnit": "800000",
-    "applications": "179",
-    "appliedUnit": "749490",
-    "amount": "74949000",
+    "applications": "312",
+    "appliedUnit": "1218250",
+    "amount": "121825000",
     "openDate": "2026-11-26",
     "closeDate": "2026-12-10",
-    "lastUpdate": "2026-12-09 17:15:24"
+    "lastUpdate": "2026-12-10 17:15:30"
   }
 ]
