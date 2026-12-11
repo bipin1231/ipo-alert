@@ -3,33 +3,22 @@
     "companyName": "Aashutosh Energy Limited - AEL (RESERVED - Project Affected Area)",
     "issueManager": "NMB CAPITAL LIMITED",
     "issuedUnit": "300000",
-    "applications": "901",
-    "appliedUnit": "515030",
-    "amount": "51503000",
+    "applications": "1284",
+    "appliedUnit": "716970",
+    "amount": "71697000",
     "openDate": "2026-11-30",
     "closeDate": "2026-12-14",
-    "lastUpdate": "2026-12-10 17:15:30"
+    "lastUpdate": "2026-12-11 17:15:14"
   },
   {
     "companyName": "Aashutosh Energy Limited - AEL (RESERVED - Project Severely Affected Area)",
     "issueManager": "NMB CAPITAL LIMITED",
     "issuedUnit": "300000",
-    "applications": "907",
-    "appliedUnit": "662200",
-    "amount": "66220000",
+    "applications": "1298",
+    "appliedUnit": "876690",
+    "amount": "87669000",
     "openDate": "2026-11-30",
     "closeDate": "2026-12-14",
-    "lastUpdate": "2026-12-10 17:15:30"
-  },
-  {
-    "companyName": "Kantipur Pharmaceuticals  Lab Limited - KPLL (RESERVED - Project Affected Area)",
-    "issueManager": "MUKTINATH CAPITAL LIMITED",
-    "issuedUnit": "800000",
-    "applications": "312",
-    "appliedUnit": "1218250",
-    "amount": "121825000",
-    "openDate": "2026-11-26",
-    "closeDate": "2026-12-10",
-    "lastUpdate": "2026-12-10 17:15:30"
+    "lastUpdate": "2026-12-11 17:15:14"
   }
 ]
